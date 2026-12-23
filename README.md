@@ -83,7 +83,7 @@ In order to perform the matchmove process, the buttons of this menu must be used
 
 1. Configure **Convert Videos to 720p** (when enabled, videos are converted to 720p prior to frame sampling and tracking, using OpenCV with `ffmpeg` as fallback. We recommend to use this option.).
 2. Click **Show ChArUco Pattern** to present a charuco pattern over the screen. Make a small video clip (about 10 seconds) of the pattern, moving the camera from different angles, presenting the pattern from many perspectives. Another option consists in collecting a set of different images from many perspectives, but we believe that the video approach is more practical.
-<a href="https://github.com/visgraf/vfx](https://youtu.be/ghyol29TsyU)▶️ Zhag's calibration video example</a>
+<a href="https://youtu.be/ghyol29TsyU">▶️ Zhag's calibration video example</a>
 4. Click **Calibrate**, select ChArUco pattern images or a calibration video (`.mp4`, `.avi`, `.mov`, etc.) created in the previous step.
 5. Monitor the **Status** field (`Zhang: processing...` until `Zhang ok...`). The resulting camera intrinsic matrix is saved to `intrinsics.txt`.
 
