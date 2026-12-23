@@ -54,7 +54,7 @@ unzip
 
 ```bash
 git clone https://github.com/brmadeira/blmatchmove.git
-cd matchmove
+cd blmatchmove
 make install
 ```
 
