@@ -53,7 +53,7 @@ unzip
 ### 2. Clone, Compile, and Package `blmatchmove.zip`
 
 ```bash
-git clone https://github.com/brmadeira/matchmove.git
+git clone https://github.com/brmadeira/blmatchmove.git
 cd matchmove
 make install
 ```
