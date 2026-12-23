@@ -89,7 +89,7 @@ In order to perform the matchmove process, the buttons of this menu must be used
 
 ### 2. Feature Tracking (`track`)
 
-1. Create a small video moving the same camera from about 10 seconds. You must keep in mind that the information comes from the movement, so you have to make a clip with movement. The camera must be using the same configurations used in the previous calibration step.![▶️ Input video](manual_files/toys.mp4)
+1. Create a small video moving the same camera from about 10 seconds. You must keep in mind that the information comes from the movement, so you have to make a clip with movement. The camera must be using the same configurations used in the previous calibration step.<a href="https://youtu.be/4Z8oRZkpVs8">▶️ Input video</a>
 2. Adjust **Num. Points** and **Min. Distance**. We recomend to use the default configurations as the first try.
 3. Click **Tracking (track)** and choose your target video which you want to add the virtual object.
 4. The add-on writes tracked features to `features.txt`, assigns the processed video as the active camera background image, and reports the saved file size in **Status**.
@@ -127,7 +127,8 @@ Note that the calibration process do not estimate the last cameras of the video.
 
 
 ### 5. Example of Result
-[▶️ Video Result](manual_files/matchmove.mp4)
+<a href="https://youtu.be/0UXrBU8lPl4">▶️ Video Result</a>
+
 
 
 ### Advanced Files
